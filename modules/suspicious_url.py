@@ -38,7 +38,15 @@ def detect_susp_urls(email, claimed_domain=None):
 
     return suspicious
 
-def suspicious_url_detector():
+def suspicious_url_detector(email_text):
+    
+    
+    
+    
+    
+    
+    
+    
     try:
         with open(email_text, 'rb') as file:
             file_content = file.read()
